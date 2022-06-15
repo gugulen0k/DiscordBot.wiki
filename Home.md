@@ -11,4 +11,4 @@
 ***
 > [Fix] *name of the file, files, directories* (this name is necessary if there are changes that do not affect the project)
 >
-> [Fix] api.rb
+> `[Fix] /api file.txt`
